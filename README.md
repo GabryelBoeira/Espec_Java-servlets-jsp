@@ -1,4 +1,4 @@
-<h1 align="center"> Desenvolvimento Web com Java e Spring Boot </h1>
+<h1 align="center"> Desenvolvimento Web (Servlets E Jsp) com Java e Spring Boot </h1>
 
 ### Sobre a disciplina :
 
